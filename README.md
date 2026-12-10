@@ -106,4 +106,4 @@ I redesigned this product's interface after observing users: one question per sc
 
 ## Author
 
-**Fida Fathima K** · [Portfolio](https://fidafathimak.netlify.app) · [LinkedIn](ADD LINK) · fk106078@gmail.com
+**Fida Fathima K** · [Portfolio](https://fidafathimak.netlify.app) · Linkdin: https://www.linkedin.com/in/fida-fathima-975641298/ · fk106078@gmail.com
