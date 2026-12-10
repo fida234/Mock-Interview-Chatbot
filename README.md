@@ -2,10 +2,7 @@
 
 An AI interview coach that reads your resume and runs a realistic mock interview for your target role. Answer by typing or speaking, get instant feedback on every answer, and receive a detailed performance report with a 4-week improvement roadmap at the end.
 
-![Demo](assets/demo.png)
-<!-- Add a screenshot or GIF of the app in assets/demo.png -->
 
-**Live demo:** [ADD LINK IF DEPLOYED]
 
 ## Features
 
@@ -73,7 +70,7 @@ streamlit run app.py
 ```
 <!-- Change app.py to the real name of your main file -->
 
-Then open the link Streamlit prints (usually http://localhost:8501).
+
 
 ## Project Structure
 
